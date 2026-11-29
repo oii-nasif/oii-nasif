@@ -1,45 +1,8 @@
 {
  "login": "oii-nasif",
- "today": "2026-11-28",
+ "today": "2026-11-29",
  "since": 2017,
  "weeks": [
-  [
-   {
-    "date": "2025-11-23",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-24",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-25",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-26",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-11-27",
-    "count": 1,
-    "level": 1
-   },
-   {
-    "date": "2025-11-28",
-    "count": 2,
-    "level": 1
-   },
-   {
-    "date": "2025-11-29",
-    "count": 4,
-    "level": 1
-   }
-  ],
   [
    {
     "date": "2025-11-30",
@@ -1960,21 +1923,24 @@
    },
    {
     "date": "2026-11-28",
-    "count": 0,
-    "level": 0
+    "count": 1,
+    "level": 1
+   }
+  ],
+  [
+   {
+    "date": "2026-11-29",
+    "count": 1,
+    "level": 1
    }
   ]
  ],
- "lastYear": 620,
- "allTime": 927,
+ "lastYear": 622,
+ "allTime": 929,
  "publicRepos": 35,
  "stars": 24,
  "followers": 33,
  "last30": [
-  {
-   "date": "2026-10-30",
-   "count": 0
-  },
   {
    "date": "2026-10-31",
    "count": 6
@@ -2089,13 +2055,17 @@
   },
   {
    "date": "2026-11-28",
-   "count": 0
+   "count": 1
+  },
+  {
+   "date": "2026-11-29",
+   "count": 1
   }
  ],
  "current": {
-  "days": 0,
-  "from": null,
-  "to": null
+  "days": 2,
+  "from": "2026-11-28",
+  "to": "2026-11-29"
  },
  "longest": {
   "days": 10,

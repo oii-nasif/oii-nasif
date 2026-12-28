@@ -1,6 +1,6 @@
 {
  "login": "oii-nasif",
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "since": 2017,
  "weeks": [
   [
@@ -1932,6 +1932,11 @@
     "date": "2026-12-27",
     "count": 0,
     "level": 0
+   },
+   {
+    "date": "2026-12-28",
+    "count": 0,
+    "level": 0
    }
   ]
  ],
@@ -1941,10 +1946,6 @@
  "stars": 24,
  "followers": 33,
  "last30": [
-  {
-   "date": "2026-11-28",
-   "count": 1
-  },
   {
    "date": "2026-11-29",
    "count": 1
@@ -2060,12 +2061,16 @@
   {
    "date": "2026-12-27",
    "count": 0
+  },
+  {
+   "date": "2026-12-28",
+   "count": 0
   }
  ],
  "current": {
-  "days": 2,
-  "from": "2026-12-25",
-  "to": "2026-12-26"
+  "days": 0,
+  "from": null,
+  "to": null
  },
  "longest": {
   "days": 10,

@@ -1,6 +1,6 @@
 {
  "login": "oii-nasif",
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "since": 2017,
  "weeks": [
   [
@@ -1950,21 +1950,22 @@
    },
    {
     "date": "2026-12-31",
+    "count": 3,
+    "level": 1
+   },
+   {
+    "date": "2027-01-01",
     "count": 0,
     "level": 0
    }
   ]
  ],
- "lastYear": 645,
- "allTime": 964,
+ "lastYear": 648,
+ "allTime": 967,
  "publicRepos": 36,
  "stars": 24,
  "followers": 33,
  "last30": [
-  {
-   "date": "2026-12-02",
-   "count": 0
-  },
   {
    "date": "2026-12-03",
    "count": 0
@@ -2079,13 +2080,17 @@
   },
   {
    "date": "2026-12-31",
+   "count": 3
+  },
+  {
+   "date": "2027-01-01",
    "count": 0
   }
  ],
  "current": {
-  "days": 2,
+  "days": 3,
   "from": "2026-12-29",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
  "longest": {
   "days": 10,
@@ -2198,7 +2203,7 @@
   "the-monsters-changed-powerbi": {
    "stars": 0
   },
-  "twisted-with-love": {
+  "knot-by-naziat": {
    "stars": 0
   }
  }
